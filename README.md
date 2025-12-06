@@ -1,5 +1,9 @@
 This is the sample code to accompany the book *Haskell in Depth* (Vitaly Bragilevsky, Manning Publications 2021).
 
+## Build and run
+
+### On local
+
 To get the source code on your system, you may want to clone this repository:
 ```
 $ git clone https://github.com/bravit/hid-examples.git
@@ -11,7 +15,14 @@ To work with the code on your system, you need either:
 * [A Minimal GHC installation](https://www.haskell.org/downloads)
 * [The Haskell Platform](https://www.haskell.org/platform/)
 
+### On Firebase Studio
 
+*Firebase Studio uses nix, with the configuration in the .idx/dev.nix file.*
+
+1. [Firebase Studio](https://studio.firebase.google.com/) 
+2. Import Repo 
+3. Input Repo URL: https://github.com/thanhhaa/hid-examples.git
+ 
 ## Using `cabal` (3.0+)
 
 To build the whole package, issue the following command:
